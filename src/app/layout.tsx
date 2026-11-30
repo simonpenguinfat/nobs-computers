@@ -8,8 +8,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "NO BS COMPUTERS — Custom Desktop Builds",
-  description: "Honest custom PC builds matched to your needs and budget.",
+  title: "Bytecycle — PCs built from e-waste",
+  description: "We collect dead electronics, pick out the parts that still work and build them into computers.",
 };
 
 export const viewport: Viewport = {
