@@ -17,7 +17,7 @@ export default function BuildGallery({ builds }: BuildGalleryProps) {
             Previous Builds
           </h2>
           <p className="text-neutral-500 max-w-xl mx-auto text-sm sm:text-base">
-            Every system is custom-tailored. Here are a few recent projects.
+            Our builders are familiar with PCs. For example, we built these. They weren’t made from e‑waste, but they show you the kind of work we do.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
