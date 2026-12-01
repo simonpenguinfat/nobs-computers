@@ -17,7 +17,7 @@ export function H2({ children, className = "" }: { children: ReactNode; classNam
 }
 
 export function Lead({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <p className={`mt-5 text-lg sm:text-xl max-w-[42rem] ${className}`} style={{ color: "var(--note)" }}>{children}</p>;
+  return <p className={`mt-5 text-xl sm:text-2xl max-w-[42rem] ${className}`} style={{ color: "var(--note)" }}>{children}</p>;
 }
 
 type BtnProps = {
@@ -147,7 +147,7 @@ export function PageHero({
         {eyebrow ? <Eyebrow className={navy ? "!text-[color:var(--orange)]" : ""}>{eyebrow}</Eyebrow> : null}
         <h1 className="display mt-3 text-[2.5rem] leading-[0.95] sm:text-6xl lg:text-7xl max-w-[16ch]">{title}</h1>
         {children ? (
-          <div className="mt-6 max-w-[42rem] text-lg sm:text-xl" style={{ color: navy ? "#dfe3ea" : "var(--note)" }}>
+          <div className="mt-6 max-w-[42rem] text-xl sm:text-2xl" style={{ color: navy ? "#dfe3ea" : "var(--note)" }}>
             {children}
           </div>
         ) : null}
