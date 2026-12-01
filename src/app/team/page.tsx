@@ -12,13 +12,13 @@ const TEAM = [
   {
     name: "Ricky",
     handle: "r1ck9",
-    role: "Builder",
+    role: "Co-founder",
     blurb: "Builds and tests the machines and keeps the site running.",
   },
   {
     name: "Simon",
     handle: "simonpenguinfat",
-    role: "Builder & maintainer",
+    role: "Co-founder & maintainer",
     blurb: "Maintains the code and helps rebuild and sort the parts that come in.",
   },
 ];
