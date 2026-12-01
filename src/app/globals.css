@@ -2,8 +2,8 @@
 /* ---- Bytecycle design system (one type scale, one palette: navy/orange/grey; never violet) ---- */
 :root{
   --ink:#13161c; --navy:#1c2452; --core:#0e1230; --orange:#ffb24d; --orange-ink:#8a4b00;
-  --house:#c9ced6; --paper:#ffffff; --note:#4a5260; --rail:#13161c;
-  --line:#dadfe6; --surface:#f3f5f8;
+  --house:#c9ced6; --house2:#d7dadf; --plate:#eceef2; --paper:#ffffff; --note:#4a5260; --rail:#13161c;
+  --line:#b9c0ca; --surface:#d7dadf;
   --xr-plastic:#ffb24d; --xr-board:#7ed67f; --xr-metal:#7fb2ff; --xr-dense:#2447c8;
   --r-btn:10px; --r-card:16px;
 }
@@ -43,7 +43,7 @@ body{font-family:var(--font-body),system-ui,sans-serif;color:var(--ink)}
 }
 
 body {
-  background-color: #ffffff;
+  background-color: #c9ced6;
   color: #0a0a0a;
 }
 

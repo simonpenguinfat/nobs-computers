@@ -33,7 +33,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
-      <body className="antialiased min-h-screen bg-white text-[color:var(--ink)]">{children}</body>
+      <body className="antialiased min-h-screen bg-[#c9ced6] text-[color:var(--ink)]">{children}</body>
     </html>
   );
 }

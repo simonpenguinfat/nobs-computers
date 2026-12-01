@@ -51,7 +51,7 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      <section className="bg-white">
+      <section className="bg-[#c9ced6]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
           <h2 className="text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950">
             Who receives them
@@ -71,7 +71,7 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      <section className="bg-neutral-100">
+      <section className="bg-[#d7dadf]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
           <h2 className="text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950 max-w-[20ch]">
             Beyond the build
@@ -102,7 +102,7 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      <section className="bg-white border-t border-border">
+      <section className="bg-[#c9ced6] border-t border-border">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 flex flex-wrap items-center gap-4">
           <h2 className="text-2xl sm:text-3xl display font-extrabold tracking-tight text-neutral-950 mr-auto max-w-[22ch]">
             Got old electronics? They could be the next one.

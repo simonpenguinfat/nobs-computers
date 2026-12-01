@@ -115,7 +115,7 @@ export function ProofBuilds() {
                 <li
                   key={sp}
                   className="px-3 py-1.5 text-sm font-semibold"
-                  style={{ color: "var(--ink)", background: "var(--surface)", borderRadius: "8px" }}
+                  style={{ color: "var(--ink)", background: "var(--house2)", borderRadius: "8px" }}
                 >
                   {sp}
                 </li>

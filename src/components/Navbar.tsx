@@ -9,7 +9,7 @@ interface NavbarProps {
 
 export default function Navbar({ user, loading }: NavbarProps) {
   return (
-    <nav className="border-b border-border bg-white/95 backdrop-blur-md sticky top-0 z-50">
+    <nav className="sticky top-0 z-50 backdrop-blur-md border-b border-[#b9c0ca]/70 bg-[#c9ced6]/85">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 sm:h-24 flex items-center justify-between gap-3">
         <BrandLogo imageClassName="h-8 sm:h-9 w-auto" />
 

@@ -101,8 +101,8 @@ export function PageHero({
 }
 
 const TONES: Record<string, CSSProperties> = {
-  paper: { background: "#fff", color: "var(--ink)" },
-  surface: { background: "var(--surface)", color: "var(--ink)" },
+  paper: { background: "var(--house)", color: "var(--ink)" },
+  surface: { background: "var(--house2)", color: "var(--ink)" },
   navy: { background: "var(--navy)", color: "#fff" },
 };
 

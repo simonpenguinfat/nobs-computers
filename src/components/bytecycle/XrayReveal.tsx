@@ -20,7 +20,7 @@ export default function XrayReveal({
   return (
     <div
       className={`xray lift ${on ? "on" : ""}`}
-      style={{ aspectRatio: ratio, background: "var(--surface)", cursor: "pointer" }}
+      style={{ aspectRatio: ratio, background: "var(--plate)", cursor: "pointer" }}
       role="button"
       tabIndex={0}
       aria-pressed={on}

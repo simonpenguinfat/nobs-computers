@@ -4,10 +4,10 @@ import site from "../../content/site.json";
 
 export default function SiteFooter() {
   return (
-    <footer className="border-t border-border py-10 sm:py-12 px-4 bg-white">
+    <footer className="py-10 sm:py-12 px-4" style={{ background: "var(--navy)", color: "#fff" }}>
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-        <BrandLogo imageClassName="h-9 sm:h-11 w-auto" />
-        <div className="text-neutral-500 text-sm text-center sm:text-right space-y-1.5">
+        <BrandLogo imageClassName="h-9 sm:h-11 w-auto brightness-0 invert opacity-90" />
+        <div className="text-sm text-center sm:text-right space-y-1.5" style={{ color: "rgba(223,227,234,.7)" }}>
           <p>&copy; {new Date().getFullYear()} {site.siteName}</p>
           {(site.contactEmail || site.youtubeUrl) && (
             <p className="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1">

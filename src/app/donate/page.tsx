@@ -52,7 +52,7 @@ export default function DonatePage() {
         </div>
       </PageHero>
 
-      <section className="bg-neutral-100">
+      <section className="bg-[#d7dadf]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
           <div>
             <h2 className="text-2xl sm:text-3xl display font-extrabold tracking-tight text-neutral-950">What we take</h2>
@@ -76,7 +76,7 @@ export default function DonatePage() {
         </div>
       </section>
 
-      <section id="how-to" className="scroll-mt-24 bg-white">
+      <section id="how-to" className="scroll-mt-24 bg-[#c9ced6]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
           <h2 className="text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950">How to donate</h2>
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
