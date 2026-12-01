@@ -35,6 +35,12 @@ export default function Navbar({ user, loading }: NavbarProps) {
                 About
               </Link>
               <Link
+                href="/team"
+                className="hidden md:inline-flex text-sm transition-colors px-2 sm:px-3 py-2 font-medium text-[color:var(--ink)] hover:text-[color:var(--orange-ink)]"
+              >
+                Team
+              </Link>
+              <Link
                 href="/impact"
                 className="text-sm transition-colors px-2 sm:px-3 py-2 font-medium text-[color:var(--ink)] hover:text-[color:var(--orange-ink)]"
               >
