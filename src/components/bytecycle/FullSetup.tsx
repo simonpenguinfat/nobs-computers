@@ -82,7 +82,7 @@ const EXTRAS = [
 
 export default function FullSetup() {
   return (
-    <Section id="setup" tone="paper">
+    <Section id="setup" tone="paper" scatter="board">
       <div className="max-w-[46rem]">
         <Eyebrow>What we build</Eyebrow>
         <H2 className="mt-3">A full setup, not just a box</H2>

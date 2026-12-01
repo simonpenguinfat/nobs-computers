@@ -50,7 +50,7 @@ const WAYS = [
 
 export function WhatWeDo() {
   return (
-    <Section id="how" tone="paper">
+    <Section id="how" tone="paper" scatter="tools">
       <div className="max-w-[46rem]">
         <Eyebrow>What we do</Eyebrow>
         <H2 className="mt-3">Dead electronics in, working computers out</H2>
@@ -95,7 +95,7 @@ export function WhatWeDo() {
 
 export function ProofBuilds() {
   return (
-    <Section id="builds" tone="surface">
+    <Section id="builds" tone="surface" scatter="tower">
       <div className="max-w-[46rem]">
         <Eyebrow>Proof</Eyebrow>
         <H2 className="mt-3">Our builders know PCs</H2>
@@ -130,7 +130,7 @@ export function ProofBuilds() {
 
 export function WaysToHelp() {
   return (
-    <Section id="help" tone="navy">
+    <Section id="help" tone="navy" scatter="net">
       <div className="max-w-[46rem]">
         <Eyebrow>Get involved</Eyebrow>
         <H2 className="mt-3">Ways to help</H2>

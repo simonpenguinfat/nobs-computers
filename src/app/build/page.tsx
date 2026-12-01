@@ -6,7 +6,7 @@ export default function BuildPage() {
   return (
     <>
       <NavbarAuth />
-      <main className="py-10 sm:py-14 px-4 sm:px-6 bg-gradient-to-b from-brand-50/40 to-white min-h-[calc(100vh-5rem)]">
+      <main className="py-10 sm:py-14 px-4 sm:px-6 bg-[#c9ced6] min-h-[calc(100vh-5rem)]">
         <BuildRequestWizard />
       </main>
       <SiteFooter />

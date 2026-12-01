@@ -43,7 +43,7 @@ export default function DonatePage() {
     <>
       <NavbarAuth />
 
-      <PageHero eyebrow="Donate parts" title="Give your old tech a second life">
+      <PageHero eyebrow="Donate parts" title="Give your old tech a second life" scatter="net">
         That drawer of dead electronics is someone&rsquo;s next computer. Bring it in or book a pickup, and
         we&rsquo;ll do the rest. You can put your name on a supporter card when you&rsquo;re done.
         <div className="mt-8 flex flex-wrap gap-3">

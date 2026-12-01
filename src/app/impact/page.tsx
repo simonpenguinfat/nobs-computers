@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import NavbarAuth from "@/components/NavbarAuth";
 import SiteFooter from "@/components/SiteFooter";
+import { PageHero } from "@/components/bytecycle/ui";
 
 const NAVY = "#1c2452";
 const ORANGE = "#ffb24d";
@@ -36,20 +37,10 @@ export default function ImpactPage() {
     <>
       <NavbarAuth />
 
-      <section style={{ background: NAVY, color: "#fff" }}>
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-          <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: ORANGE }}>
-            Where it goes
-          </p>
-          <h1 className="mt-4 text-4xl sm:text-6xl display font-extrabold tracking-tight max-w-[16ch]">
-            A second-hand part becomes someone&rsquo;s computer
-          </h1>
-          <p className="mt-5 text-lg max-w-[42rem]" style={{ color: "#dfe3ea" }}>
-            Every machine we rebuild is given away, not sold. Here&rsquo;s who receives them, and the parts of
-            the work that happen before and after the build.
-          </p>
-        </div>
-      </section>
+      <PageHero eyebrow="Where it goes" title={"A second-hand part becomes someone’s computer"} tone="navy" scatter="board">
+        Every machine we rebuild is given away, not sold. Here&rsquo;s who receives them, and the parts of
+        the work that happen before and after the build.
+      </PageHero>
 
       <section className="bg-[#c9ced6]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">

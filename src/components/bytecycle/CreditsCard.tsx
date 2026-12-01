@@ -41,7 +41,7 @@ export default function CreditsCard() {
         className="relative overflow-hidden rounded-2xl p-7 sm:p-9 flex flex-col justify-between aspect-square"
         style={{
           margin: 0,
-          background: `radial-gradient(130% 90% at 80% 0, #2a3566, ${NAVY} 55%, #141833)`,
+          background: NAVY,
           color: "#fff",
           boxShadow: "0 30px 60px -28px rgba(19,22,28,.55)",
         }}

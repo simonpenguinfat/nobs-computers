@@ -14,12 +14,12 @@ export default function AboutPage() {
     <>
       <NavbarAuth />
 
-      <PageHero eyebrow="About Bytecycle" title="We rebuild e-waste into computers, then give them away">
+      <PageHero eyebrow="About Bytecycle" title="We rebuild e-waste into computers, then give them away" scatter="mix">
         Bytecycle is a non-profit. We collect dead electronics, test what&rsquo;s inside, and build the good
         parts into working PCs for students, newcomers, and anyone who can&rsquo;t easily afford one.
       </PageHero>
 
-      <Section tone="paper">
+      <Section tone="paper" scatter="board">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div className="max-w-[40rem]">
             <Eyebrow>Who we are</Eyebrow>
@@ -37,7 +37,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section tone="navy">
+      <Section tone="navy" scatter="net">
         <div className="max-w-[46rem]">
           <Eyebrow className="!text-[color:var(--orange)]">Why we do it</Eyebrow>
           <H2 className="mt-3">Working parts get thrown out every day</H2>
@@ -62,7 +62,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section tone="surface" scatter="tower">
         <div className="max-w-[46rem]">
           <Eyebrow>Get involved</Eyebrow>
           <H2 className="mt-3">It runs on donated parts and donated time</H2>

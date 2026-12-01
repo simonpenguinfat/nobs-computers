@@ -73,21 +73,77 @@ export function Card({
 }
 
 /* The scanner-bench page header — grey house ground + display type, like the hero. */
+/* A faint, grayscale scatter of real salvaged parts behind a section — different arrangement each
+   time, so no two grounds look the same. Decorative only; kept well clear of the text column. */
+type Piece = { src: string; s: CSSProperties };
+const SCATTERS: Record<string, Piece[]> = {
+  tools: [
+    { src: "keyboard", s: { right: "-7%", bottom: "-16%", width: "42%", transform: "rotate(-8deg)" } },
+    { src: "drive", s: { right: "16%", top: "-10%", width: "13%", transform: "rotate(11deg)" } },
+  ],
+  board: [
+    { src: "gpu", s: { right: "-5%", top: "6%", width: "40%", transform: "rotate(6deg)" } },
+    { src: "psu", s: { right: "22%", bottom: "-18%", width: "24%", transform: "rotate(-7deg)" } },
+  ],
+  net: [
+    { src: "router", s: { right: "5%", bottom: "-18%", width: "26%", transform: "rotate(8deg)" } },
+    { src: "monitor", s: { right: "-8%", top: "-8%", width: "34%", transform: "rotate(-5deg)" } },
+  ],
+  tower: [
+    { src: "tower", s: { right: "-6%", top: "-8%", width: "33%", transform: "rotate(6deg)" } },
+    { src: "keyboard", s: { right: "12%", bottom: "-20%", width: "34%", transform: "rotate(-10deg)" } },
+  ],
+  mix: [
+    { src: "laptop", s: { right: "-7%", bottom: "-14%", width: "40%", transform: "rotate(-6deg)" } },
+    { src: "gpu", s: { right: "22%", top: "-12%", width: "20%", transform: "rotate(10deg)" } },
+  ],
+};
+
+export type ScatterKey = keyof typeof SCATTERS;
+
+export function Scatter({ v, on = "light" }: { v: ScatterKey; on?: "light" | "dark" }) {
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden" style={{ zIndex: 0 }}>
+      {SCATTERS[v].map((p, i) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          key={i}
+          src={`/bytecycle/${p.src}.webp`}
+          alt=""
+          loading="lazy"
+          className="absolute"
+          style={{
+            opacity: on === "dark" ? 0.07 : 0.12,
+            filter: on === "dark" ? "grayscale(1) brightness(2.2)" : "grayscale(1) contrast(1.05)",
+            ...p.s,
+          }}
+        />
+      ))}
+    </div>
+  );
+}
+
 export function PageHero({
   eyebrow,
   title,
   children,
   tone = "house",
+  scatter,
 }: {
   eyebrow?: ReactNode;
   title: ReactNode;
   children?: ReactNode;
   tone?: "house" | "navy";
+  scatter?: ScatterKey;
 }) {
   const navy = tone === "navy";
   return (
-    <section style={navy ? { background: "var(--navy)", color: "#fff" } : { background: "var(--house)", color: "var(--ink)" }}>
-      <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-12 sm:pb-16">
+    <section
+      className="relative overflow-hidden"
+      style={navy ? { background: "var(--navy)", color: "#fff" } : { background: "var(--house)", color: "var(--ink)" }}
+    >
+      {scatter ? <Scatter v={scatter} on={navy ? "dark" : "light"} /> : null}
+      <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-12 sm:pb-16">
         {eyebrow ? <Eyebrow className={navy ? "!text-[color:var(--orange)]" : ""}>{eyebrow}</Eyebrow> : null}
         <h1 className="display mt-3 text-[2.5rem] leading-[0.95] sm:text-6xl lg:text-7xl max-w-[16ch]">{title}</h1>
         {children ? (
@@ -110,16 +166,19 @@ export function Section({
   children,
   id,
   tone = "paper",
+  scatter,
   className = "",
 }: {
   children: ReactNode;
   id?: string;
   tone?: "paper" | "surface" | "navy";
+  scatter?: ScatterKey;
   className?: string;
 }) {
   return (
-    <section id={id} className={`scroll-mt-24 ${className}`} style={TONES[tone]}>
-      <div className="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">{children}</div>
+    <section id={id} className={`relative overflow-hidden scroll-mt-24 ${className}`} style={TONES[tone]}>
+      {scatter ? <Scatter v={scatter} on={tone === "navy" ? "dark" : "light"} /> : null}
+      <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">{children}</div>
     </section>
   );
 }
