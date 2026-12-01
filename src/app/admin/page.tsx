@@ -52,7 +52,8 @@ export default async function AdminPage() {
             >
               Website
             </Link>
-            <LogoutButton className="text-sm px-3 py-2 rounded-lg border border-border hover:bg-neutral-50 text-neutral-700" />
+            <Link href="/admin/donations" className="text-sm px-3 py-2 rounded-lg border border-border hover:bg-surface-light transition-colors text-neutral-700">Donor log</Link>
+              <LogoutButton className="text-sm px-3 py-2 rounded-lg border border-border hover:bg-neutral-50 text-neutral-700" />
           </div>
         </div>
       </header>

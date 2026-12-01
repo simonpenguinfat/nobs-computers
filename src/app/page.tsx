@@ -1,37 +1,16 @@
 import NavbarAuth from "@/components/NavbarAuth";
-import BuildGallery from "@/components/BuildGallery";
 import SiteFooter from "@/components/SiteFooter";
-import {
-  HomeFAQ,
-  HomeFinalCTA,
-  HomeHowItWorks,
-  HomePromises,
-  HomeServices,
-  HomeTesting,
-  HomeWhatYouProvide,
-} from "@/components/home/HomeSections";
-import { getShowcaseBuilds } from "@/lib/showcase-builds";
 import BytecycleHero from "@/components/bytecycle/BytecycleHero";
+import { WhatWeDo, ProofBuilds, WaysToHelp } from "@/components/bytecycle/NonProfit";
 
-export default async function HomePage() {
-  const builds = await getShowcaseBuilds();
-
+export default function HomePage() {
   return (
     <>
       <NavbarAuth />
-
       <BytecycleHero />
-
-      <HomePromises />
-      <HomeHowItWorks />
-      <HomeServices />
-      <div id="builds" className="scroll-mt-24">
-        <BuildGallery builds={builds} />
-      </div>
-      <HomeWhatYouProvide />
-      <HomeTesting />
-      <HomeFAQ />
-      <HomeFinalCTA />
+      <WhatWeDo />
+      <ProofBuilds />
+      <WaysToHelp />
       <SiteFooter />
     </>
   );
