@@ -28,7 +28,7 @@ export default function TeamPage() {
     <>
       <NavbarAuth />
 
-      <PageHero eyebrow="Team" title="The people on the benches" scatter="mix">
+      <PageHero eyebrow="Team" title="The builders" scatter="mix">
         A small group that already builds and repairs PCs, doing it to keep good parts out of landfill. Find
         us on GitHub below.
       </PageHero>
