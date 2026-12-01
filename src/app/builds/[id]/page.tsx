@@ -90,13 +90,13 @@ export default async function BuildDetailPage({ params }: BuildDetailPageProps) 
 
         <div className="border-t border-border pt-8 text-center">
           <p className="text-neutral-600 mb-4">
-            Want a custom build like this one?
+            Have old parts that could go into a build like this?
           </p>
           <Link
-            href="/build"
+            href="/donate"
             className="inline-block px-8 py-3 bg-brand-600 hover:bg-brand-500 text-white font-medium rounded-lg transition-colors"
           >
-            Build My PC
+            Donate parts
           </Link>
         </div>
       </article>

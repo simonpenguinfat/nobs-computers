@@ -115,9 +115,9 @@ export default function SignupForm() {
           <div className="bg-surface-card border border-border rounded-xl p-6 sm:p-8 shadow-sm">
             <h1 className="text-2xl font-bold mb-1 text-neutral-900">Create an account</h1>
             <p className="text-neutral-500 text-sm mb-6">
-              Already submitted a build? Create a password to track it. New here?{" "}
-              <Link href="/build" className="text-brand-600 font-semibold hover:text-brand-500">
-                Start with the questionnaire
+              Already submitted a build? Create a password to track it. Have old parts to give?{" "}
+              <Link href="/donate" className="text-brand-600 font-semibold hover:text-brand-500">
+                Donate them here
               </Link>
               .
             </p>

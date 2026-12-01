@@ -109,9 +109,9 @@ export default function LoginForm() {
             </form>
 
             <p className="text-center text-sm text-neutral-500 mt-6">
-              Don&apos;t have a build yet?{" "}
-              <Link href="/build" className="text-brand-600 font-semibold hover:text-brand-500">
-                Start Build My PC
+              Have old parts to give?{" "}
+              <Link href="/donate" className="text-brand-600 font-semibold hover:text-brand-500">
+                Donate parts
               </Link>
             </p>
           </div>

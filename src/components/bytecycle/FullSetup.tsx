@@ -25,6 +25,11 @@ const PARTS = [
     p: "A full keyboard, cleaned and checked key by key. Wired, so there is nothing to charge or pair.",
   },
   {
+    base: "monitor",
+    name: "Monitor",
+    p: "A screen to see it all on. We match a working, tested monitor to every tower we hand out.",
+  },
+  {
     base: "router",
     name: "Internet",
     p: "If someone needs to get online, a wiped, working router goes in the box too.",
@@ -70,7 +75,6 @@ function Glyph({ d }: { d: "monitor" | "mouse" | "sound" | "os" }) {
 }
 
 const EXTRAS = [
-  { d: "monitor" as const, name: "Monitor", p: "A screen to see it all on, matched to every tower." },
   { d: "mouse" as const, name: "Mouse", p: "Tracks cleanly. Small thing, but the setup needs it." },
   { d: "sound" as const, name: "Sound", p: "Speakers or a tested headset for calls, class and music." },
   { d: "os" as const, name: "Set up and ready", p: "Signed in, updated, basics installed before it ships." },
@@ -120,7 +124,7 @@ export default function FullSetup() {
       {/* Everything around it */}
       <div className="mt-14 pt-10" style={{ borderTop: "1px solid var(--line)" }}>
         <h3 className="display text-xl sm:text-2xl">And everything around it</h3>
-        <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div className="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
           {EXTRAS.map((e) => (
             <div
               key={e.name}
