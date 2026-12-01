@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import site from "../../content/site.json";
 
@@ -10,9 +11,17 @@ interface BrandLogoProps {
 export default function BrandLogo({
   href = "/",
   className = "",
+  imageClassName = "h-8 sm:h-9 w-auto",
 }: BrandLogoProps) {
   const content = (
-    <span className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-950">{site.siteName}</span>
+    <Image
+      src="/logo.png"
+      alt={site.siteName}
+      width={720}
+      height={169}
+      priority
+      className={imageClassName}
+    />
   );
 
   if (!href) {

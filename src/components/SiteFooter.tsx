@@ -6,7 +6,7 @@ export default function SiteFooter() {
   return (
     <footer className="border-t border-border py-10 sm:py-12 px-4 bg-white">
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-        <BrandLogo imageClassName="w-64 sm:w-80 h-auto max-h-24 sm:max-h-28" />
+        <BrandLogo imageClassName="h-9 sm:h-11 w-auto" />
         <div className="text-neutral-500 text-sm text-center sm:text-right space-y-1.5">
           <p>&copy; {new Date().getFullYear()} {site.siteName}</p>
           {(site.contactEmail || site.youtubeUrl) && (
@@ -26,7 +26,7 @@ export function SiteFooterDark() {
   return (
     <footer className="border-t border-neutral-800 py-10 px-4 bg-neutral-950 text-neutral-400">
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-        <BrandLogo href="/" imageClassName="w-48 sm:w-56 h-auto max-h-16 brightness-0 invert opacity-90" />
+        <BrandLogo href="/" imageClassName="h-8 sm:h-9 w-auto brightness-0 invert opacity-90" />
         <div className="text-sm text-center sm:text-right space-y-1.5">
           <p className="text-neutral-500">&copy; {new Date().getFullYear()} {site.siteName}</p>
           {(site.contactEmail || site.youtubeUrl) && (
