@@ -158,7 +158,7 @@ export function WaysToHelp() {
         </div>
         <div className="mt-10 flex flex-wrap gap-3.5 items-center">
           <Link
-            href="#help"
+            href="/donate"
             className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full font-semibold"
             style={{ background: ORANGE, color: INK }}
           >

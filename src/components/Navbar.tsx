@@ -29,13 +29,19 @@ export default function Navbar({ user, loading }: NavbarProps) {
           ) : (
             <>
               <Link
+                href="/impact"
+                className="text-sm text-neutral-700 hover:text-brand-600 transition-colors px-2 sm:px-3 py-2 font-medium"
+              >
+                Where it goes
+              </Link>
+              <Link
                 href="/login"
                 className="text-sm text-neutral-700 hover:text-brand-600 transition-colors px-2 sm:px-3 py-2 font-medium"
               >
                 Log in
               </Link>
               <Link
-                href="/#help"
+                href="/donate"
                 className="text-sm px-3 sm:px-4 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-semibold transition-colors"
               >
                 Donate
