@@ -41,7 +41,7 @@ export default function ImpactPage() {
           <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: ORANGE }}>
             Where it goes
           </p>
-          <h1 className="mt-4 text-4xl sm:text-6xl font-extrabold tracking-tight max-w-[16ch]">
+          <h1 className="mt-4 text-4xl sm:text-6xl display font-extrabold tracking-tight max-w-[16ch]">
             A second-hand part becomes someone&rsquo;s computer
           </h1>
           <p className="mt-5 text-lg max-w-[42rem]" style={{ color: "#dfe3ea" }}>
@@ -53,7 +53,7 @@ export default function ImpactPage() {
 
       <section className="bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950">
+          <h2 className="text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950">
             Who receives them
           </h2>
           <p className="mt-3 text-neutral-600 max-w-[44rem]">
@@ -73,7 +73,7 @@ export default function ImpactPage() {
 
       <section className="bg-neutral-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950 max-w-[20ch]">
+          <h2 className="text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950 max-w-[20ch]">
             Beyond the build
           </h2>
           <p className="mt-3 text-neutral-600 max-w-[44rem]">
@@ -87,7 +87,7 @@ export default function ImpactPage() {
                 style={i < 2 ? { borderColor: INK } : undefined}
               >
                 <div
-                  className="shrink-0 w-9 h-9 rounded-full grid place-items-center font-extrabold text-sm"
+                  className="shrink-0 w-9 h-9 rounded-[10px] grid place-items-center font-extrabold text-sm"
                   style={{ background: ORANGE, color: INK }}
                 >
                   {i + 1}
@@ -104,19 +104,19 @@ export default function ImpactPage() {
 
       <section className="bg-white border-t border-border">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 flex flex-wrap items-center gap-4">
-          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-950 mr-auto max-w-[22ch]">
+          <h2 className="text-2xl sm:text-3xl display font-extrabold tracking-tight text-neutral-950 mr-auto max-w-[22ch]">
             Got old electronics? They could be the next one.
           </h2>
           <Link
             href="/donate"
-            className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full font-semibold"
+            className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-[10px] font-semibold"
             style={{ background: ORANGE, color: INK }}
           >
             Donate parts
           </Link>
           <Link
             href="/credits"
-            className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full font-semibold text-neutral-950"
+            className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-[10px] font-semibold text-neutral-950"
             style={{ boxShadow: `inset 0 0 0 2px ${INK}` }}
           >
             Get your supporter card

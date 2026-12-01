@@ -1,4 +1,29 @@
 @import "tailwindcss";
+/* ---- Bytecycle design system (one type scale, one palette: navy/orange/grey; never violet) ---- */
+:root{
+  --ink:#13161c; --navy:#1c2452; --orange:#ffb24d; --orange-ink:#8a4b00;
+  --house:#c9ced6; --paper:#ffffff; --note:#4a5260; --rail:#13161c;
+  --line:#dadfe6; --surface:#f3f5f8;
+  --xr-plastic:#ffb24d; --xr-board:#7ed67f; --xr-metal:#7fb2ff; --xr-dense:#2447c8;
+  --r-btn:10px; --r-card:16px;
+}
+html{font-family:var(--font-body),system-ui,sans-serif}
+body{font-family:var(--font-body),system-ui,sans-serif;color:var(--ink)}
+.display{font-family:var(--font-display),"Arial Narrow",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.0;font-stretch:108%}
+.eyebrow{font-weight:700;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
+/* one hover language */
+.lift{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s cubic-bezier(.2,.8,.2,1)}
+@media(hover:hover){.lift:hover{transform:translateY(-2px);box-shadow:0 16px 32px -20px rgba(19,22,28,.45)}}
+.press{transition:transform .14s cubic-bezier(.2,.8,.2,1)}.press:active{transform:scale(.97)}
+/* x-ray reveal: a part shows its insides on hover/focus */
+.xray{position:relative;overflow:hidden;border-radius:var(--r-card)}
+.xray img{display:block;width:100%;height:auto}
+.xray .xr{position:absolute;inset:0;opacity:0;transition:opacity .35s ease;background:#0e1230}
+.xray .xr img{filter:none}
+@media(hover:hover){.xray:hover .xr,.xray:focus-within .xr{opacity:1}}
+.xray.on .xr{opacity:1}
+@media(prefers-reduced-motion:reduce){.lift,.press,.xray .xr{transition:none}}
+
 
 @theme {
   --color-brand-50: #eff6ff;
@@ -41,3 +66,10 @@ textarea:focus {
   border-color: var(--color-brand-500);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand-500) 20%, transparent);
 }
+
+/* x-ray interaction affordance */
+.xray-tag{position:absolute;right:10px;bottom:10px;z-index:4;display:inline-flex;align-items:center;gap:6px;
+  padding:4px 10px;border-radius:999px;font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(19,22,28,.06);color:var(--note);transition:background .25s,color .25s}
+.xray-tag::before{content:"";width:9px;height:9px;border-radius:50%;box-shadow:inset 0 0 0 2px currentColor}
+.xray:hover .xray-tag,.xray:focus-within .xray-tag,.xray.on .xray-tag{background:var(--orange);color:var(--ink)}

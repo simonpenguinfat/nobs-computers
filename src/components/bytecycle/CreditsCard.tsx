@@ -107,7 +107,7 @@ export default function CreditsCard() {
           <button
             type="button"
             onClick={copyCaption}
-            className="inline-flex items-center justify-center min-h-[52px] px-6 rounded-full font-semibold cursor-pointer transition-transform active:scale-95"
+            className="inline-flex items-center justify-center min-h-[52px] px-6 rounded-[10px] font-semibold cursor-pointer transition-transform active:scale-95"
             style={{ background: ORANGE, color: INK, border: 0 }}
           >
             {copied ? "Caption copied" : "Copy caption for Instagram"}
@@ -119,7 +119,7 @@ export default function CreditsCard() {
             <button
               type="submit"
               disabled={pending || !clean(name)}
-              className="inline-flex items-center justify-center min-h-[52px] px-6 rounded-full font-semibold cursor-pointer transition-transform active:scale-95 disabled:opacity-50"
+              className="inline-flex items-center justify-center min-h-[52px] px-6 rounded-[10px] font-semibold cursor-pointer transition-transform active:scale-95 disabled:opacity-50"
               style={{ background: INK, color: "#fff", border: 0 }}
             >
               {pending ? "Logging…" : state.ok ? "Logged ✓" : "Log my donation"}

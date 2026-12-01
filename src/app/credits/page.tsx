@@ -13,7 +13,7 @@ export default function CreditsPage() {
     <>
       <NavbarAuth />
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-        <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-neutral-950 max-w-[20ch]">
+        <h1 className="text-3xl sm:text-5xl display font-extrabold tracking-tight text-neutral-950 max-w-[20ch]">
           You gave old tech a second life
         </h1>
         <p className="mt-4 text-neutral-600 text-lg max-w-[42rem]">

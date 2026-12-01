@@ -47,7 +47,7 @@ export default function DonatePage() {
           <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: "#b26a00" }}>
             Donate parts
           </p>
-          <h1 className="mt-4 text-4xl sm:text-6xl font-extrabold tracking-tight text-neutral-950 max-w-[15ch]">
+          <h1 className="mt-4 text-4xl sm:text-6xl display font-extrabold tracking-tight text-neutral-950 max-w-[15ch]">
             Give your old tech a second life
           </h1>
           <p className="mt-5 text-neutral-600 text-lg max-w-[42rem]">
@@ -57,14 +57,14 @@ export default function DonatePage() {
           <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="#how-to"
-              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full font-semibold"
+              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-[10px] font-semibold"
               style={{ background: ORANGE, color: INK }}
             >
               How to donate
             </a>
             <Link
               href="/credits"
-              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full font-semibold text-neutral-950"
+              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-[10px] font-semibold text-neutral-950"
               style={{ boxShadow: `inset 0 0 0 2px ${INK}` }}
             >
               Get your supporter card
@@ -76,7 +76,7 @@ export default function DonatePage() {
       <section className="bg-neutral-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-950">What we take</h2>
+            <h2 className="text-2xl sm:text-3xl display font-extrabold tracking-tight text-neutral-950">What we take</h2>
             <ul className="mt-5">
               {TAKE.map((t) => (
                 <li key={t} className="py-2.5 border-t border-border text-neutral-700">{t}</li>
@@ -84,7 +84,7 @@ export default function DonatePage() {
             </ul>
           </div>
           <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-950">Please don&rsquo;t send</h2>
+            <h2 className="text-2xl sm:text-3xl display font-extrabold tracking-tight text-neutral-950">Please don&rsquo;t send</h2>
             <ul className="mt-5">
               {SKIP.map((t) => (
                 <li key={t} className="py-2.5 border-t border-border text-neutral-600">{t}</li>
@@ -99,7 +99,7 @@ export default function DonatePage() {
 
       <section id="how-to" className="scroll-mt-24 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950">How to donate</h2>
+          <h2 className="text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950">How to donate</h2>
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-border p-7">
               <h3 className="font-extrabold text-lg text-neutral-950">Drop it off</h3>
@@ -116,7 +116,7 @@ export default function DonatePage() {
             </div>
           </div>
 
-          <h2 className="mt-16 text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950">
+          <h2 className="mt-16 text-3xl sm:text-4xl display font-extrabold tracking-tight text-neutral-950">
             What happens to your donation
           </h2>
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">

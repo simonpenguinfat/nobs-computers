@@ -1,15 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Anybody, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
+const display = Anybody({
   subsets: ["latin"],
+  axes: ["wdth"],
+  variable: "--font-display",
+  display: "swap",
+});
+const body = Hanken_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-body",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: "Bytecycle — PCs built from e-waste",
-  description: "We collect dead electronics, pick out the parts that still work and build them into computers.",
+  description:
+    "A non-profit that collects dead electronics and rebuilds the good parts into computers for people who need one.",
 };
 
 export const viewport: Viewport = {
@@ -24,10 +32,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className={`${inter.className} antialiased min-h-screen bg-white text-neutral-950`}>
-        {children}
-      </body>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
+      <body className="antialiased min-h-screen bg-white text-[color:var(--ink)]">{children}</body>
     </html>
   );
 }
