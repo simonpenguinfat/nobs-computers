@@ -1,7 +1,7 @@
 @import "tailwindcss";
 /* ---- Bytecycle design system (one type scale, one palette: navy/orange/grey; never violet) ---- */
 :root{
-  --ink:#13161c; --navy:#1c2452; --orange:#ffb24d; --orange-ink:#8a4b00;
+  --ink:#13161c; --navy:#1c2452; --core:#0e1230; --orange:#ffb24d; --orange-ink:#8a4b00;
   --house:#c9ced6; --paper:#ffffff; --note:#4a5260; --rail:#13161c;
   --line:#dadfe6; --surface:#f3f5f8;
   --xr-plastic:#ffb24d; --xr-board:#7ed67f; --xr-metal:#7fb2ff; --xr-dense:#2447c8;

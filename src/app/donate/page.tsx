@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import NavbarAuth from "@/components/NavbarAuth";
 import SiteFooter from "@/components/SiteFooter";
+import { PageHero, Btn } from "@/components/bytecycle/ui";
 
 const NAVY = "#1c2452";
 const ORANGE = "#ffb24d";
@@ -42,36 +43,14 @@ export default function DonatePage() {
     <>
       <NavbarAuth />
 
-      <section className="bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-          <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: "#b26a00" }}>
-            Donate parts
-          </p>
-          <h1 className="mt-4 text-4xl sm:text-6xl display font-extrabold tracking-tight text-neutral-950 max-w-[15ch]">
-            Give your old tech a second life
-          </h1>
-          <p className="mt-5 text-neutral-600 text-lg max-w-[42rem]">
-            That drawer of dead electronics is someone&rsquo;s next computer. Bring it in or book a pickup, and
-            we&rsquo;ll do the rest. You can put your name on a supporter card when you&rsquo;re done.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href="#how-to"
-              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-[10px] font-semibold"
-              style={{ background: ORANGE, color: INK }}
-            >
-              How to donate
-            </a>
-            <Link
-              href="/credits"
-              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-[10px] font-semibold text-neutral-950"
-              style={{ boxShadow: `inset 0 0 0 2px ${INK}` }}
-            >
-              Get your supporter card
-            </Link>
-          </div>
+      <PageHero eyebrow="Donate parts" title="Give your old tech a second life">
+        That drawer of dead electronics is someone&rsquo;s next computer. Bring it in or book a pickup, and
+        we&rsquo;ll do the rest. You can put your name on a supporter card when you&rsquo;re done.
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Btn href="#how-to">How to donate</Btn>
+          <Btn href="/credits" variant="ghost">Get your supporter card</Btn>
         </div>
-      </section>
+      </PageHero>
 
       <section className="bg-neutral-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">

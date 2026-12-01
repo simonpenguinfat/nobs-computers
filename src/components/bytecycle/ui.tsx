@@ -72,6 +72,34 @@ export function Card({
   );
 }
 
+/* The scanner-bench page header — grey house ground + display type, like the hero. */
+export function PageHero({
+  eyebrow,
+  title,
+  children,
+  tone = "house",
+}: {
+  eyebrow?: ReactNode;
+  title: ReactNode;
+  children?: ReactNode;
+  tone?: "house" | "navy";
+}) {
+  const navy = tone === "navy";
+  return (
+    <section style={navy ? { background: "var(--navy)", color: "#fff" } : { background: "var(--house)", color: "var(--ink)" }}>
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-12 sm:pb-16">
+        {eyebrow ? <Eyebrow className={navy ? "!text-[color:var(--orange)]" : ""}>{eyebrow}</Eyebrow> : null}
+        <h1 className="display mt-3 text-[2.5rem] leading-[0.95] sm:text-6xl lg:text-7xl max-w-[16ch]">{title}</h1>
+        {children ? (
+          <div className="mt-6 max-w-[42rem] text-lg sm:text-xl" style={{ color: navy ? "#dfe3ea" : "var(--note)" }}>
+            {children}
+          </div>
+        ) : null}
+      </div>
+    </section>
+  );
+}
+
 const TONES: Record<string, CSSProperties> = {
   paper: { background: "#fff", color: "var(--ink)" },
   surface: { background: "var(--surface)", color: "var(--ink)" },

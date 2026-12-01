@@ -29,20 +29,27 @@ export default function Navbar({ user, loading }: NavbarProps) {
           ) : (
             <>
               <Link
+                href="/about"
+                className="hidden sm:inline-flex text-sm transition-colors px-2 sm:px-3 py-2 font-medium text-[color:var(--ink)] hover:text-[color:var(--orange-ink)]"
+              >
+                About
+              </Link>
+              <Link
                 href="/impact"
-                className="text-sm text-neutral-700 hover:text-brand-600 transition-colors px-2 sm:px-3 py-2 font-medium"
+                className="text-sm transition-colors px-2 sm:px-3 py-2 font-medium text-[color:var(--ink)] hover:text-[color:var(--orange-ink)]"
               >
                 Where it goes
               </Link>
               <Link
                 href="/login"
-                className="text-sm text-neutral-700 hover:text-brand-600 transition-colors px-2 sm:px-3 py-2 font-medium"
+                className="hidden sm:inline-flex text-sm transition-colors px-2 sm:px-3 py-2 font-medium text-[color:var(--ink)] hover:text-[color:var(--orange-ink)]"
               >
                 Log in
               </Link>
               <Link
                 href="/donate"
-                className="text-sm px-3 sm:px-4 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-semibold transition-colors"
+                className="press text-sm px-4 sm:px-5 py-2.5 font-semibold transition-colors text-[color:var(--ink)]"
+                style={{ background: "var(--orange)", borderRadius: "var(--r-btn)" }}
               >
                 Donate
               </Link>

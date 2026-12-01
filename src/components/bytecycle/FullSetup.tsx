@@ -32,7 +32,7 @@ const PARTS = [
 ];
 
 function Glyph({ d }: { d: "monitor" | "mouse" | "sound" | "os" }) {
-  const common = { fill: "none", stroke: "var(--ink)", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+  const common = { fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   return (
     <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
       {d === "monitor" && (
@@ -125,16 +125,16 @@ export default function FullSetup() {
             <div
               key={e.name}
               className="lift flex gap-4 items-start p-5"
-              style={{ background: "var(--surface)", border: "1px solid var(--line)", borderRadius: "var(--r-card)" }}
+              style={{ background: "var(--core, #0e1230)", borderRadius: "var(--r-card)", color: "#eef1f5" }}
             >
-              <span className="shrink-0" style={{ color: "var(--ink)" }}>
+              <span className="shrink-0" style={{ color: "#eef1f5" }}>
                 <Glyph d={e.d} />
               </span>
               <div>
-                <h4 className="font-bold" style={{ color: "var(--ink)" }}>
+                <h4 className="font-bold" style={{ color: "#fff" }}>
                   {e.name}
                 </h4>
-                <p className="mt-1 text-sm" style={{ color: "var(--note)" }}>
+                <p className="mt-1 text-sm" style={{ color: "rgba(223,227,234,.72)" }}>
                   {e.p}
                 </p>
               </div>
